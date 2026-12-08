@@ -11,12 +11,12 @@ import useUserSync from "./hooks/useUserSync";
 
 function App() {
   // const {data, isError, isLoading, refetch} = use()
-  const { isClerkLoaded, isSignedIn} = useAuthReq();
+  const { isClerkLoaded} = useAuthReq();
 
   useUserSync()
 
   if (!isClerkLoaded) return null;
-  
+
   return (
     <div className="min-h-screen bg-base-100">
       <Navbar />
