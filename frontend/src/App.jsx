@@ -5,8 +5,18 @@ import ProductPage from "./pages/ProductPage";
 import ProfilePage from "./pages/ProfilePage";
 import CreatePage from "./pages/CreatePage";
 import EditProductPage from "./pages/EditProductPage";
+import { useMutation } from "@tanstack/react-query";
+import useAuthReq from "./hooks/useAuthReq";
+import useUserSync from "./hooks/useUserSync";
 
 function App() {
+  // const {data, isError, isLoading, refetch} = use()
+  const { isClerkLoaded} = useAuthReq();
+
+  useUserSync()
+
+  if (!isClerkLoaded) return null;
+
   return (
     <div className="min-h-screen bg-base-100">
       <Navbar />
