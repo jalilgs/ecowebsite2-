@@ -3,35 +3,23 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-
   "engines": {
     "node": ">=20.0.0"
   },
-
   "scripts": {
     "build": "npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend && npm run build --prefix backend",
     "start": "npm run db:push --prefix backend && npm run start --prefix backend"
   },
   "repository": {
     "type": "git",
-<<<<<<< HEAD
     "url": "git+https://github.com/burakorkmez/productify.git"
-=======
-    "url": "git+https://github.com/jalilgs/ecowebsite2-.git"
->>>>>>> cdfaa3ed321a72b244f388e84a81aadd76c1809c
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-<<<<<<< HEAD
     "url": "https://github.com/burakorkmez/productify/issues"
   },
   "homepage": "https://github.com/burakorkmez/productify#readme"
-=======
-    "url": "https://github.com/jalilgs/ecowebsite2-/issues"
-  },
-  "homepage": "https://github.com/jalilgs/ecowebsite2-#readme"
->>>>>>> cdfaa3ed321a72b244f388e84a81aadd76c1809c
 }
